@@ -1,6 +1,6 @@
 const header = `
 
-    <a href="/">
+    <a href="/" style="text-decoration: none">
         <div class="logo">
             <img src="/Icons/Logo_600.png" alt="Logo">
             <div></div>
@@ -44,7 +44,7 @@ const footer = `
             <p class="dot">•</p>
         <a href="/kontakt">Kontakt</a>
     </div>
-    <p class="fCopyright">© Leon Mayer, 01/2026</p>
+    <p class="fCopyright">© Leon Mayer, Dez. 2026</p>
 
 `;
 

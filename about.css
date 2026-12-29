@@ -2,7 +2,6 @@
     color: white;
 }
 
-
 .aboutText {
     font-size: 16px;
     max-width: 90%;
@@ -10,11 +9,13 @@
     margin: auto;
     margin-bottom: 20px;
     line-height: 180%;
+    text-align: justify;
 }
 
 #portrait {
     max-width: 90%;
     width: 500px;
+    margin-bottom: 20px;
 }
 
 .line {
